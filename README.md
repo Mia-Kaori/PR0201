@@ -214,7 +214,7 @@ sudo ufw status
 | 21 | Control |
 | 40000-40100 | Datos en modo pasivo |
  
-![Firewall](images/18-firewall.PNG)
+![Firewall](images/ufw-status.PNG)
  
 ## 8. Modo texto y modo binario
  
