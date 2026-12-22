@@ -19,6 +19,7 @@ Las pruebas y sus capturas están en [CHECKLIST.md](CHECKLIST.md).
 7. [Firewall](#7-firewall)
 8. [Modo texto y modo binario](#8-modo-texto-y-modo-binario)
 9. [Instalación automática con el script](#9-instalación-automática-con-el-script)
+10. [Estructura del repositorio](#10-estructura-del-repositorio)
  
 ## 1. Arquitectura
  
@@ -241,4 +242,28 @@ sudo ./ftp-install.sh
 ```
  
 Se puede ejecutar varias veces: si los grupos o los usuarios ya existen, no da error, y solo guarda la copia de la configuración original la primera vez.
+
+## 10. Estructura del repositorio
+
+```
+.
+├── .gitignore
+├── README.md
+├── CHECKLIST.md
+├── images/
+└── scripts/
+    ├── .env.example
+    └── ftp-install.sh
+```
+
+| Archivo | Contenido |
+|---|---|
+| `README.md` | Documento técnico |
+| `CHECKLIST.md` | Pruebas realizadas, con sus capturas e incidencias |
+| `images/` | Capturas de pantalla |
+| `scripts/ftp-install.sh` | Script de instalación automática |
+| `scripts/.env.example` | Plantilla de las variables de configuración |
+| `.gitignore` | Evita que se suba el archivo `.env` |
+
+El archivo `scripts/.env` no aparece porque contiene las contraseñas y solo existe en local.
  
