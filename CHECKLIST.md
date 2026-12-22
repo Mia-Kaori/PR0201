@@ -73,7 +73,7 @@ sudo usermod -l admin_web -d /home/admin_web -m ami_web
 - **Causa:** el fallo estaba en la máquina cliente, no en el servidor. Lo atribuimos a AppArmor: en las versiones recientes de Ubuntu, su perfil para `ftp` (`tnftp`) solo permite leer en el directorio personal, pero sí escribir en `/tmp`.
 - **Solución:** trabajamos desde `/tmp/pruebas` y comprobamos los archivos con `cat` y `md5sum` fuera de la sesión FTP.
  
-![Error al descargar](images/19-incidencia-apparmor.PNG)
+![Error al descargar](images/18-incidencia-apparmor.PNG)
  
 ### 4.3. El archivo del invitado estaba vacío
  
